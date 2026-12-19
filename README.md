@@ -161,20 +161,12 @@ Dedicated workspaces for Cases, Attack Map, Timeline, File Report, Evidence Log,
 
 ## Download & Installation
 
-All binaries are attached to **[GitHub Releases](https://github.com/islamSalem78/CloudTraceAI/releases/latest)** (not stored in Git).
+The Linux builds are attached to **[GitHub Releases](https://github.com/islamSalem78/CloudTraceAI/releases/latest)** (not stored in Git).
 
 | Platform | File | Size |
 |----------|------|------|
-| Windows x64 (portable) | [`CloudTrace.AI-1.0.0-win.zip`](https://github.com/islamSalem78/CloudTraceAI/releases/download/v1.0.0/CloudTrace.AI-1.0.0-win.zip) | 106 MB |
 | Linux x64 (AppImage) | [`CloudTrace.AI-1.0.0.AppImage`](https://github.com/islamSalem78/CloudTraceAI/releases/download/v1.0.0/CloudTrace.AI-1.0.0.AppImage) | 103 MB |
 | Debian / Ubuntu (amd64) | [`cloudtrace-ai_1.0.0_amd64.deb`](https://github.com/islamSalem78/CloudTraceAI/releases/download/v1.0.0/cloudtrace-ai_1.0.0_amd64.deb) | 72 MB |
-
-### Windows
-1. Download and extract `CloudTrace.AI-1.0.0-win.zip` to a local drive.
-2. Run `CloudTrace AI.exe`. First launch may take 15–40 seconds while Chromium unpacks.
-3. The build is unsigned, so SmartScreen may prompt: **More info → Run anyway**.
-
-No installation is required — everything runs from the extracted folder.
 
 ### Linux (AppImage)
 ```bash
@@ -192,7 +184,7 @@ sudo apt install ./cloudtrace-ai_1.0.0_amd64.deb
 ```
 
 ### Requirements
-- 64-bit Windows 10/11 or a 64-bit Linux desktop.
+- 64-bit Linux desktop (x64).
 - Linux AppImage needs FUSE 2 (`libfuse2`); the DEB pulls its runtime dependencies automatically.
 - Optional: Python 3 + Capstone (or `objdump`) for disassembling Heaven's Gate candidate regions; VirtualBox (`VBoxManage`) is detected by the sandbox capability probe.
 
@@ -201,7 +193,6 @@ sudo apt install ./cloudtrace-ai_1.0.0_amd64.deb
 
 | File | SHA-256 |
 |------|---------|
-| `CloudTrace.AI-1.0.0-win.zip` | `f418be0101921b7df57f0c36b51f9aeb2ccffa9843ad3934ce9290d8965a8bb5` |
 | `CloudTrace.AI-1.0.0.AppImage` | `45a3e35b4f717f50dc85042b81816140462aa1f680c52f83cf1881598de8d966` |
 | `cloudtrace-ai_1.0.0_amd64.deb` | `329ec4bfd58884eec3218dd419cff56da7cef52a94f5f295780cd166bd58bff9` |
 
@@ -221,7 +212,7 @@ CloudTraceAI/
 └── .gitignore
 ```
 
-Release builds (`Windows/`, `Linux/`) and local tooling configuration are excluded from version control; installers are distributed through GitHub Releases.
+Release binaries and local tooling configuration are excluded from version control; Linux installers are distributed through GitHub Releases.
 
 ---
 
@@ -249,5 +240,5 @@ CloudTrace AI is intended for **authorized digital forensics, incident response,
 ## Credits & Notices
 
 - **Developed by:** CloudTrace AI Team — Huawei Academy, Delta University.
-- **Bundled components:** Electron and Chromium are distributed under their own licenses; see `LICENSE.electron.txt` and `LICENSES.chromium.html` inside the Windows release package.
+- **Bundled components:** Electron and Chromium are distributed under their own licenses; see `LICENSE.electron.txt` and `LICENSES.chromium.html` inside the application distribution.
 - **License:** CloudTrace AI v1.0.0 is distributed as compiled release builds. This repository does not grant an open-source license to the application; third-party components remain under their respective licenses.
