@@ -16,8 +16,10 @@ Option B — Debian / Ubuntu:
 
 2) What this app is
 
-CloudTrace AI is an offline-first Cloud DFIR platform:
-- cloud log forensics (Huawei Cloud CTS traces and OBS access logs)
+CloudTrace AI is a Cloud DFIR platform for Huawei Cloud ECS, RDS, and
+ModelArts:
+- cloud log forensics (Huawei Cloud CTS traces for ECS, RDS, ModelArts,
+  and other services, plus OBS access logs)
 - PCAP / PcapNG network forensics (beacons, scans, DNS tunneling,
   credentials, endpoints, IOCs)
 - live host threat detection (processes, modules, network, persistence)

@@ -1,14 +1,14 @@
-![CloudTrace AI — Offline-first Cloud DFIR platform](assets/cover.png)
+![CloudTrace AI — Cloud DFIR platform for ECS, RDS, and ModelArts](assets/cover.png)
 
 # CloudTrace AI
 
-**Offline-first Cloud DFIR platform for Windows and Linux.** CloudTrace AI brings cloud log forensics, PCAP/network analysis, live host threat detection, static malware analysis, and tamper-evident chain of custody into one desktop workspace.
+**Cloud DFIR platform for Huawei Cloud ECS, RDS, and ModelArts.** CloudTrace AI brings cloud log forensics, PCAP/network analysis, live host threat detection, static malware analysis, and tamper-evident chain of custody into one desktop workspace.
 
 [![Release](https://img.shields.io/badge/release-v1.0.0-0ea5e9?style=flat-square)](https://github.com/islamSalem78/CloudTraceAI/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-22c55e?style=flat-square)](#download--installation)
 [![Electron](https://img.shields.io/badge/Electron-33.4.11-47848f?style=flat-square&logo=electron&logoColor=white)](https://www.electronjs.org/)
 [![React](https://img.shields.io/badge/React-18-61dafb?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
-[![Offline First](https://img.shields.io/badge/offline--first-no%20telemetry-8b5cf6?style=flat-square)](#privacy--security-design)
+[![Huawei Cloud](https://img.shields.io/badge/Huawei%20Cloud-ECS%20%C2%B7%20RDS%20%C2%B7%20ModelArts-c7000a?style=flat-square)](#cloud-log-forensics)
 
 ---
 
@@ -28,7 +28,7 @@ Cloud and host incidents rarely live in a single data source. An attacker may us
 
 CloudTrace AI was built to bring those layers together **on the analyst's machine**:
 
-- **Offline by design** — no telemetry, no auto-updater, no background services, and no outbound connections unless the analyst explicitly opts in.
+- **Private by design** — all analysis runs locally, with no telemetry, no auto-updater, no background services, and no outbound connections unless the analyst explicitly opts in.
 - **Evidence-first** — every finding is tied back to a raw event, file artifact, or network observation, and every evidence item is sealed with SHA-256.
 - **No black boxes** — detections come from deterministic, inspectable rules with confidence levels and clear reasoning.
 - **One workspace** — cases, evidence, analysis, attack map, timeline, reports, and custody trail in a single desktop app.
@@ -38,7 +38,7 @@ CloudTrace AI was built to bring those layers together **on the analyst's machin
 ## Key Features
 
 ### Cloud Log Forensics
-- Parses **Huawei Cloud CTS audit traces** and **OBS access logs** (JSON and JSONL, tolerant of field-name variations).
+- Parses **Huawei Cloud CTS audit traces** for **ECS, RDS, ModelArts**, and other services, plus **OBS access logs** (JSON and JSONL, tolerant of field-name variations).
 - Normalizes records into a unified event model and runs deterministic anomaly detectors:
   - first-seen actor on sensitive API
   - new source IP
@@ -149,7 +149,7 @@ Dedicated workspaces for Cases, Attack Map, Timeline, File Report, Evidence Log,
 
 ## Privacy & Security Design
 
-- **Offline-first:** all analysis runs locally. There is no telemetry, no auto-updater, and no background service.
+- **Local by default:** all analysis runs on the analyst's machine. There is no telemetry, no auto-updater, and no background service.
 - **Strict renderer boundary:** `contextIsolation: true`, `nodeIntegration: false`, a narrowly scoped preload bridge, and a Content-Security-Policy with `connect-src 'none'` for the UI.
 - **External navigation locked down:** only VirusTotal report pages may be opened in the system browser; all other `window.open` requests are denied.
 - **VirusTotal is opt-in twice:** the API key must be saved in Settings, and each analysis needs explicit per-analysis consent. Without both, no hash ever leaves the machine. The key is masked when read back to the renderer and never included in errors or results.
@@ -218,7 +218,7 @@ Release binaries and local tooling configuration are excluded from version contr
 
 ## Roadmap
 
-- [x] Cloud log forensics (Huawei Cloud CTS + OBS)
+- [x] Cloud log forensics for Huawei Cloud ECS, RDS, and ModelArts (CTS + OBS)
 - [x] PCAP/PcapNG network forensics
 - [x] Live host threat detection (Windows + Linux)
 - [x] Persistence hunter
