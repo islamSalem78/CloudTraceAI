@@ -1,0 +1,25 @@
+# CloudTrace AI v1.0.0 — Release artifacts
+# Installers are distributed as GitHub Release assets, not committed to Git.
+Linux/
+Windows/
+*.exe
+*.zip
+*.AppImage
+*.deb
+*.asar
+
+# Local tooling / agent configuration (not part of the project)
+.kilo/
+.claude/
+.agents/
+.skills/
+
+# OS and Windows download metadata
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+*.log
+
+# Temporary files
+tmp/
+temp/
