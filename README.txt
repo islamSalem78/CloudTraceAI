@@ -5,7 +5,7 @@ Downloads: https://github.com/islamSalem78/CloudTraceAI/releases/latest
 
 1) How to run on WINDOWS
 
-1. Download "CloudTrace AI-1.0.0-win.zip" from the Releases page and
+1. Download "CloudTrace.AI-1.0.0-win.zip" from the Releases page and
    extract it to a LOCAL disk.
 2. Double-click "CloudTrace AI.exe" (first launch may take 15-40 seconds —
    the window appears once Chromium finishes unpacking; be patient and
@@ -18,10 +18,10 @@ Downloads: https://github.com/islamSalem78/CloudTraceAI/releases/latest
 2) How to run on LINUX
 
 Option A (no install, any distribution):
-  chmod +x "CloudTrace AI-1.0.0.AppImage"
-  ./"CloudTrace AI-1.0.0.AppImage"
+  chmod +x "CloudTrace.AI-1.0.0.AppImage"
+  ./"CloudTrace.AI-1.0.0.AppImage"
   (requires libfuse2; if your distribution lacks it:
-   ./"CloudTrace AI-1.0.0.AppImage" --appimage-extract-and-run)
+   ./"CloudTrace.AI-1.0.0.AppImage" --appimage-extract-and-run)
 
 Option B (Debian / Ubuntu):
   sudo apt install ./cloudtrace-ai_1.0.0_amd64.deb

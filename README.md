@@ -1,3 +1,5 @@
+![CloudTrace AI — Offline-first Cloud DFIR platform](assets/cover.png)
+
 # CloudTrace AI
 
 **Offline-first Cloud DFIR platform for Windows and Linux.** CloudTrace AI brings cloud log forensics, PCAP/network analysis, live host threat detection, static malware analysis, and tamper-evident chain of custody into one desktop workspace.
@@ -12,9 +14,11 @@
 
 ## Demo
 
-▶ **[Watch the CloudTrace AI demo — github.mp4](github.mp4)** (2 min 33 s · 1080p30 · H.264/AAC)
+[![CloudTrace AI demo — animated attack map preview](assets/demo.gif)](github.mp4)
 
-The video walks through the built-in demo case **"Demo — leaked key — OBS exfiltration"**: an end-to-end investigation that correlates cloud audit logs, OBS access logs, and a suspicious executable into an animated, evidence-cited attack map (1,249 normalized events · 8 nodes · 7 links across six MITRE ATT&CK stages), followed by file analysis, PCAP forensics, reporting, and chain-of-custody verification.
+▶ **[Watch the full walkthrough — github.mp4](github.mp4)** (2 min 33 s · 1080p30 · H.264/AAC)
+
+The preview above plays automatically; click it to open the full narrated demo. The video walks through the built-in demo case **"Demo — leaked key — OBS exfiltration"**: an end-to-end investigation that correlates cloud audit logs, OBS access logs, and a suspicious executable into an animated, evidence-cited attack map (1,249 normalized events · 8 nodes · 7 links across six MITRE ATT&CK stages), followed by file analysis, PCAP forensics, reporting, and chain-of-custody verification.
 
 ---
 
@@ -161,12 +165,12 @@ All binaries are attached to **[GitHub Releases](https://github.com/islamSalem78
 
 | Platform | File | Size |
 |----------|------|------|
-| Windows x64 (portable) | [`CloudTrace AI-1.0.0-win.zip`](https://github.com/islamSalem78/CloudTraceAI/releases/download/v1.0.0/CloudTrace%20AI-1.0.0-win.zip) | 106 MB |
-| Linux x64 (AppImage) | [`CloudTrace AI-1.0.0.AppImage`](https://github.com/islamSalem78/CloudTraceAI/releases/download/v1.0.0/CloudTrace%20AI-1.0.0.AppImage) | 103 MB |
+| Windows x64 (portable) | [`CloudTrace.AI-1.0.0-win.zip`](https://github.com/islamSalem78/CloudTraceAI/releases/download/v1.0.0/CloudTrace.AI-1.0.0-win.zip) | 106 MB |
+| Linux x64 (AppImage) | [`CloudTrace.AI-1.0.0.AppImage`](https://github.com/islamSalem78/CloudTraceAI/releases/download/v1.0.0/CloudTrace.AI-1.0.0.AppImage) | 103 MB |
 | Debian / Ubuntu (amd64) | [`cloudtrace-ai_1.0.0_amd64.deb`](https://github.com/islamSalem78/CloudTraceAI/releases/download/v1.0.0/cloudtrace-ai_1.0.0_amd64.deb) | 72 MB |
 
 ### Windows
-1. Download and extract `CloudTrace AI-1.0.0-win.zip` to a local drive.
+1. Download and extract `CloudTrace.AI-1.0.0-win.zip` to a local drive.
 2. Run `CloudTrace AI.exe`. First launch may take 15–40 seconds while Chromium unpacks.
 3. The build is unsigned, so SmartScreen may prompt: **More info → Run anyway**.
 
@@ -174,12 +178,12 @@ No installation is required — everything runs from the extracted folder.
 
 ### Linux (AppImage)
 ```bash
-chmod +x "CloudTrace AI-1.0.0.AppImage"
-./"CloudTrace AI-1.0.0.AppImage"
+chmod +x "CloudTrace.AI-1.0.0.AppImage"
+./"CloudTrace.AI-1.0.0.AppImage"
 ```
 Requires `libfuse2`. If your distribution does not provide it:
 ```bash
-./"CloudTrace AI-1.0.0.AppImage" --appimage-extract-and-run
+./"CloudTrace.AI-1.0.0.AppImage" --appimage-extract-and-run
 ```
 
 ### Linux (DEB)
@@ -197,8 +201,8 @@ sudo apt install ./cloudtrace-ai_1.0.0_amd64.deb
 
 | File | SHA-256 |
 |------|---------|
-| `CloudTrace AI-1.0.0-win.zip` | `f418be0101921b7df57f0c36b51f9aeb2ccffa9843ad3934ce9290d8965a8bb5` |
-| `CloudTrace AI-1.0.0.AppImage` | `45a3e35b4f717f50dc85042b81816140462aa1f680c52f83cf1881598de8d966` |
+| `CloudTrace.AI-1.0.0-win.zip` | `f418be0101921b7df57f0c36b51f9aeb2ccffa9843ad3934ce9290d8965a8bb5` |
+| `CloudTrace.AI-1.0.0.AppImage` | `45a3e35b4f717f50dc85042b81816140462aa1f680c52f83cf1881598de8d966` |
 | `cloudtrace-ai_1.0.0_amd64.deb` | `329ec4bfd58884eec3218dd419cff56da7cef52a94f5f295780cd166bd58bff9` |
 
 ---
@@ -207,9 +211,13 @@ sudo apt install ./cloudtrace-ai_1.0.0_amd64.deb
 
 ```
 CloudTraceAI/
-├── README.md      # Documentation (this file)
-├── README.txt     # Plain-text quick start
-├── github.mp4     # Demo walkthrough (2:33, 1080p)
+├── README.md               # Documentation (this file)
+├── README.txt              # Plain-text quick start
+├── github.mp4              # Full demo walkthrough (2:33, 1080p)
+├── assets/
+│   ├── cover.png           # Repository cover banner (1600×800)
+│   ├── demo.gif            # Autoplaying attack-map preview (6.6 s)
+│   └── social-preview.png  # Social preview card (1280×640)
 └── .gitignore
 ```
 
